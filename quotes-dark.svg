@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" width="760" height="330" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"><title>Best bid and ask for KR4201F32705 in the first 30 seconds of trading on 16 February 2011</title><rect x=".5" y=".5" width="759" height="329" rx="8" fill="#0d1117" stroke="#30363d"/>
+<text x="24" y="34" fill="#efefef" font-size="17" font-weight="600" text-anchor="start">30 seconds of KOSPI 200 quotes, decoded from raw packets</text>
+<text x="24" y="55" fill="#9c9c9c" font-size="13" font-weight="400" text-anchor="start">Best bid and ask for issue KR4201F32705, in feed price units, from the 09:00 open on 16 Feb 2011</text>
+<path d="M24,78h14" stroke="#e76624" stroke-width="3"/>
+<text x="44" y="82" fill="#efefef" font-size="13" font-weight="400" text-anchor="start">Best ask</text>
+<path d="M116,78h14" stroke="#338ced" stroke-width="3"/>
+<text x="136" y="82" fill="#efefef" font-size="13" font-weight="400" text-anchor="start">Best bid</text>
+<path d="M60,270.4H672" stroke="#262c36"/>
+<text x="50" y="274.4" fill="#9c9c9c" font-size="12" font-weight="400" text-anchor="end">216</text>
+<path d="M60,240.1H672" stroke="#262c36"/>
+<text x="50" y="244.1" fill="#9c9c9c" font-size="12" font-weight="400" text-anchor="end">220</text>
+<path d="M60,209.8H672" stroke="#262c36"/>
+<text x="50" y="213.8" fill="#9c9c9c" font-size="12" font-weight="400" text-anchor="end">224</text>
+<path d="M60,179.4H672" stroke="#262c36"/>
+<text x="50" y="183.4" fill="#9c9c9c" font-size="12" font-weight="400" text-anchor="end">228</text>
+<path d="M60,149.1H672" stroke="#262c36"/>
+<text x="50" y="153.1" fill="#9c9c9c" font-size="12" font-weight="400" text-anchor="end">232</text>
+<path d="M60,118.8H672" stroke="#262c36"/>
+<text x="50" y="122.8" fill="#9c9c9c" font-size="12" font-weight="400" text-anchor="end">236</text>
+<text x="60.0" y="298" fill="#9c9c9c" font-size="12" font-weight="400" text-anchor="middle">09:00:00</text>
+<text x="162.0" y="298" fill="#9c9c9c" font-size="12" font-weight="400" text-anchor="middle">09:00:05</text>
+<text x="264.0" y="298" fill="#9c9c9c" font-size="12" font-weight="400" text-anchor="middle">09:00:10</text>
+<text x="366.0" y="298" fill="#9c9c9c" font-size="12" font-weight="400" text-anchor="middle">09:00:15</text>
+<text x="468.0" y="298" fill="#9c9c9c" font-size="12" font-weight="400" text-anchor="middle">09:00:20</text>
+<text x="570.0" y="298" fill="#9c9c9c" font-size="12" font-weight="400" text-anchor="middle">09:00:25</text>
+<text x="672.0" y="298" fill="#9c9c9c" font-size="12" font-weight="400" text-anchor="middle">09:00:30</text>
+<path d="M67.1,187.0H78.0V194.6H87.7V141.5H88.8V194.6H97.5V156.7H101.4V194.6H107.7V187.0H108.6V194.6H120.4V179.4H121.6V194.6H137.9V187.0H153.6V194.6H160.0V156.7H160.8V194.6H163.6V232.5H172.2V187.0H185.9V232.5H190.4V209.8H215.0V232.5H216.3V224.9H230.5V232.5H236.7V217.3H290.7V224.9H308.9V232.5H321.1V240.1H329.1V247.7H331.3V240.1H350.5V247.7H353.6V240.1H361.5V247.7H362.7V255.2H380.1V262.8H391.3V270.4H403.7V262.8H453.3V255.2H483.9V247.7H484.5V255.2H501.5V247.7H503.9V240.1H513.9V232.5H520.2V224.9H522.1V232.5H527.4V240.1H530.4V247.7H530.8V240.1H538.6V247.7H538.6V240.1H563.7V232.5H564.9V240.1H571.2V232.5H571.2V240.1H572.9V232.5H578.6V240.1H580.0V232.5H581.2V224.9H588.8V217.3H595.1V209.8H605.9V202.2H606.3V209.8H606.9V202.2H611.8V194.6H612.6V202.2H619.0V209.8H624.9V217.3H643.8V224.9H663.4V217.3H664.7V224.9H667.1V217.3H667.7V224.9H670.4" fill="none" stroke="#338ced" stroke-width="2" stroke-linejoin="round"/>
+<text x="680" y="236.9" fill="#efefef" font-size="13" font-weight="600" text-anchor="start">Bid 222</text>
+<path d="M67.1,179.4H75.9V156.7H76.1V149.1H78.0V179.4H81.6V149.1H87.7V133.9H88.8V179.4H94.3V133.9H97.7V141.5H153.6V103.6H155.1V141.5H157.1V156.7H159.8V164.2H160.0V103.6H172.6V164.2H177.7V179.4H192.0V187.0H199.1V179.4H206.5V187.0H215.0V209.8H230.5V179.4H232.2V187.0H256.7V209.8H290.7V217.3H308.9V224.9H321.1V232.5H329.1V240.1H331.3V232.5H341.7V224.9H341.7V232.5H350.5V240.1H353.6V232.5H354.2V224.9H362.1V240.1H362.7V247.7H377.8V240.1H380.1V255.2H444.9V247.7H448.6V240.1H484.5V247.7H501.5V240.1H503.3V232.5H507.0V217.3H512.1V232.5H512.9V217.3H522.1V224.9H527.4V232.5H538.6V224.9H545.3V217.3H552.7V224.9H565.1V232.5H571.2V224.9H578.6V232.5H579.8V224.9H581.2V217.3H584.1V209.8H591.8V202.2H600.6V194.6H603.7V202.2H605.9V194.6H606.5V202.2H606.9V194.6H611.8V187.0H612.6V194.6H619.0V202.2H624.9V209.8H631.6V202.2H640.4V209.8H643.8V217.3H663.2V209.8H664.7V217.3H667.1V209.8H667.7V217.3H670.4" fill="none" stroke="#e76624" stroke-width="2" stroke-linejoin="round"/>
+<text x="680" y="214.3" fill="#efefef" font-size="13" font-weight="600" text-anchor="start">Ask 223</text>
+<text x="24" y="316" fill="#9c9c9c" font-size="11" font-weight="400" text-anchor="start">Source: output of pcap_to_order_rust on its sample capture, ordered by exchange accept time.</text></svg>
