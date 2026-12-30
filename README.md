@@ -38,4 +38,4 @@ Compares token counts for English, Thai and Chinese on six Claude models. On cur
 
 ## Toolbox
 
-`Python` `Linux` `Hugging Face` `scikit-learn`
+`Python` `pandas` `Linux` `Hugging Face` `scikit-learn`
